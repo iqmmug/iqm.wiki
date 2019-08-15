@@ -5,9 +5,9 @@ IQM is an image processing application written in Java. It is mainly constructed
 Citation:
 P. Kainz, M. Mayrhofer-Reinhartshuber, and H. Ahammer. IQM: An extensible and portable open source application for image and signal analysis in java. PLoS ONE, 10(1):e0116329, Jan. 2015.
 
-Features
-Image Analysis
-Signal Processing
-Plugin Extensibility
-Serial/Parallel Stack Processing
-Groovy Script Interface
+Features:
+Image Analysis,
+Signal Processing,
+Plugin Extensibility,
+Serial/Parallel Stack Processing,
+Groovy Script Interface,
