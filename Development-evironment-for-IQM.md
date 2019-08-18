@@ -3,7 +3,7 @@ This guide describes the required steps to set up the development environment fo
 ## System Requirements
 Oracle JDK 9 or higher ([https://openjdk.java.net](https://openjdk.java.net) or [https://www.oracle.com/technetwork/java/javase/downloads/index.html](https://www.oracle.com/technetwork/java/javase/downloads/index.html))
 Eclipse SDK ([https://www.oracle.com/technetwork/java/javase/downloads/index.html](https://www.oracle.com/technetwork/java/javase/downloads/index.html)), or any other Java SDK. However, for this guide we will use Eclipse.
-Apache Maven 3.x ([https://www.oracle.com/technetwork/java/javase/downloads/index.html](https://www.oracle.com/technetwork/java/javase/downloads/index.html))
+Apache Maven 3.x ([http://maven.apache.org/](http://maven.apache.org/))
 (Optional) TortoiseGit or any other Git desktop integration software with a convenient GUI for handling svn commands ([http://tortoisegit.tigris.org](http://tortoisegit.tigris.org))
 
 ## Installation
