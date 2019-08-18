@@ -1,4 +1,3 @@
-## Getting Started
 This guide describes the required steps to set up the development environment for IQM using Eclipse, Git, and Maven.
 
 ## System Requirements
