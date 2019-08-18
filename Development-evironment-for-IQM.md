@@ -82,7 +82,7 @@ The output should be something like the following:
 
 [INFO] Reactor Summary:
 
-[INFO]
+[INFO] --------------------------------------------------------
 
 [INFO] IQM ............................................... SUCCESS [7.034s]
 
@@ -96,11 +96,11 @@ The output should be something like the following:
 
 [INFO] IQM - Application ................................. SUCCESS [0.788s]
 
-[INFO] 
+[INFO] --------------------------------------------------------
 
 [INFO] BUILD SUCCESS
 
-[INFO] 
+[INFO] --------------------------------------------------------
 
 [INFO] Total time: 23.184s
 
@@ -108,7 +108,7 @@ The output should be something like the following:
 
 [INFO] Final Memory: 7M/17M
 
-[INFO] 
+[INFO] --------------------------------------------------------
 
 ### Import the Eclipse projects into Eclipse
 Run Eclipse and select File -> Import..., select General -> Existing Projects into Workspace and hit "Next":
