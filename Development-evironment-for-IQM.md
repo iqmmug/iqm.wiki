@@ -1,13 +1,13 @@
 This guide describes the required steps to set up the development environment for IQM using Eclipse, Git, and Maven.
 
 ## System Requirements
-Oracle JDK 9 or higher ([https://openjdk.java.net](https://openjdk.java.net) or [https://www.oracle.com/technetwork/java/javase/downloads/index.html](https://www.oracle.com/technetwork/java/javase/downloads/index.html))
+- Oracle JDK 9 or higher ([https://openjdk.java.net](https://openjdk.java.net) or [https://www.oracle.com/technetwork/java/javase/downloads/index.html](https://www.oracle.com/technetwork/java/javase/downloads/index.html))
 
-Eclipse SDK ([https://www.eclipse.org/downloads/](https://www.eclipse.org/downloads/)), or any other Java SDK. However, for this guide we will use Eclipse.
+- Eclipse SDK ([https://www.eclipse.org/downloads/](https://www.eclipse.org/downloads/)), or any other Java SDK. However, for this guide we will use Eclipse.
 
-Apache Maven 3.x ([https://maven.apache.org/](https://maven.apache.org/))
+- Apache Maven 3.x ([https://maven.apache.org/](https://maven.apache.org/))
 
-(Optional)TortoiseGit or any other Git desktop integration software with a convenient GUI for handling svn commands ([https://tortoisegit.org](https://tortoisegit.org))
+- (Optional)TortoiseGit or any other Git desktop integration software with a convenient GUI for handling git commands ([https://tortoisegit.org](https://tortoisegit.org))
 
 ## Installation
 Oracle JDK
