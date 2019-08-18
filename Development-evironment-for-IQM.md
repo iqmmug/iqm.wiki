@@ -78,7 +78,7 @@ Open a new command prompt at the pom's location and type
 mvn clean eclipse:clean eclipse:eclipse 
 in order to create entirely new projects. 
 The output should be something like the following:
-[INFO] ------------------------------------------------------------------------
+[INFO]
 [INFO] Reactor Summary:
 [INFO]
 [INFO] IQM ............................................... SUCCESS [7.034s]
@@ -87,13 +87,13 @@ The output should be something like the following:
 [INFO] IQM - Standard Plot Operator Bundle ............... SUCCESS [0.218s]
 [INFO] IQM - Application Core ............................ SUCCESS [0.308s]
 [INFO] IQM - Application ................................. SUCCESS [0.788s]
-[INFO] ------------------------------------------------------------------------
+[INFO] 
 [INFO] BUILD SUCCESS
-[INFO] ------------------------------------------------------------------------
+[INFO] 
 [INFO] Total time: 23.184s
-[INFO] Finished at: Wed May 15 18:30:49 CEST 2013
+[INFO] Finished at: Wed May 15 18:30:49 CEST 2019
 [INFO] Final Memory: 7M/17M
-[INFO] ------------------------------------------------------------------------
+[INFO] 
 
 ### Import the Eclipse projects into Eclipse
 Run Eclipse and select File -> Import..., select General -> Existing Projects into Workspace and hit "Next":
