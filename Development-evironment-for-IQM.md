@@ -25,7 +25,7 @@ According to the installation instructions and depending on your OS you will hav
 ## Eclipse SDK
 Download the Eclipse SDK from and unzip it to a custom location.
 Install some useful Eclipse plugins for the development as you like:
-- WindowBuilder ([http://www.eclipse.org/windowbuilder/](http://www.eclipse.org/windowbuilder/), Eclipse update site: http://download.eclipse.org/windowbuilder/WB/release/R201209281200/4.2/)
+- WindowBuilder ([http://www.eclipse.org/windowbuilder/](http://www.eclipse.org/windowbuilder/)
 - MoreUnit ([https://moreunit.github.io/MoreUnit-Eclipse/](https://moreunit.github.io/MoreUnit-Eclipse/)/
 Of course you are free to install any other Eclipse version or IDE using the package manager on your Linux system, but keep in mind the compatibility of your plugins.
 
